@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06152f">
+  <meta name="description" content="SOHAG TECHNOLOGY — Tech, Tips, Tricks, AI, Software and Digital Resources.">
+  <title>SOHAG TECHNOLOGY | Official Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav-wrap">
+    <a class="brand" href="#home">SOHAG <span>TECHNOLOGY</span></a>
+    <nav aria-label="প্রধান নেভিগেশন">
+      <a href="#home">হোম</a><a href="#topics">বিষয়সমূহ</a><a href="#files">ফাইল লাইব্রেরি</a><a href="#contact">যোগাযোগ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="home">
+  <section class="hero wrap">
+    <div class="hero-frame"><img class="banner" src="banner.webp" alt="SOHAG TECHNOLOGY ব্যানার" fetchpriority="high"></div>
+    <div class="intro">
+      <span class="eyebrow">DREAM BIGGER · LEARN MORE · GROW TOGETHER</span>
+      <h1>স্বাগতম <span>SOHAG TECHNOLOGY</span>-তে</h1>
+      <p>প্রযুক্তি শিখুন, নতুন কিছু জানুন, আর AI ও ডিজিটাল দুনিয়ার সঙ্গে এগিয়ে চলুন।</p>
+      <div class="hero-actions"><a class="btn btn-yellow" href="#topics">বিষয়সমূহ দেখুন <b>↓</b></a><a class="btn btn-ghost" href="#files">ফাইল লাইব্রেরি</a></div>
+    </div>
+  </section>
+
+  <section id="topics" class="section wrap">
+    <div class="section-title"><span class="eyebrow">EXPLORE & LEARN</span><h2>আমাদের বিষয়সমূহ</h2><p>এক জায়গায় প্রযুক্তি, শেখা ও প্রয়োজনীয় ডিজিটাল রিসোর্স।</p></div>
+    <div class="topic-grid">
+      <article class="topic-card"><div class="topic-icon">💻</div><h3>Software & Apps</h3><p>সফটওয়্যার ও অ্যাপের অফিসিয়াল ওয়েবসাইট ও ডাউনলোড।</p><a class="btn btn-yellow" href="https://www.ninite.com/" target="_blank" rel="noopener noreferrer">সফটওয়্যার দেখুন ↗</a></article>
+      <article class="topic-card"><div class="topic-icon">🤖</div><h3>AI Tools</h3><p>জনপ্রিয় AI টুল ও সহায়ক প্রযুক্তি।</p><a class="btn btn-yellow" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">AI Tools দেখুন ↗</a></article>
+      <article class="topic-card"><div class="topic-icon">🎬</div><h3>Videos & Photos</h3><p>ভিডিও ও ছবি তৈরি, সম্পাদনা এবং ফ্রি মিডিয়া রিসোর্স।</p><a class="btn btn-yellow" href="https://www.canva.com/" target="_blank" rel="noopener noreferrer">Media Tools দেখুন ↗</a></article>
+      <article class="topic-card"><div class="topic-icon">📰</div><h3>Tech Tips</h3><p>প্রযুক্তি শেখার গাইড, টিউটোরিয়াল ও সহায়তা।</p><a class="btn btn-yellow" href="https://www.w3schools.com/" target="_blank" rel="noopener noreferrer">গাইড দেখুন ↗</a></article>
+    </div>
+  </section>
+
+  <section id="files" class="section wrap library-section">
+    <div class="library-head">
+      <div><span class="eyebrow">GOOGLE DRIVE DOWNLOAD CENTER</span><h2>অনলাইন ফাইল লাইব্রেরি</h2><p>Google Drive-এ রাখা প্রকাশিত ফাইল দেখুন ও ডাউনলোড করুন।</p></div>
+    </div>
+    <div class="drive-notice"><strong>ফাইল লাইব্রেরি</strong><p>নিচে আপনার Google Drive ফোল্ডারের ফাইল দেখা যাবে। ফাইল যোগ বা মুছতে পারবেন শুধু Drive-এর মালিক।</p><a id="driveOpen" class="btn btn-yellow" href="#" target="_blank" rel="noopener noreferrer">Google Drive ফোল্ডার খুলুন ↗</a></div>
+    <div class="drive-frame-wrap"><iframe id="driveFrame" title="SOHAG TECHNOLOGY Google Drive ফাইল" src="about:blank" loading="lazy" allow="autoplay"></iframe></div>
+    <p id="status" class="status" role="status">Google Drive ফোল্ডার লিংক যোগ করার অপেক্ষায়।</p>
+  </section>
+  <section id="resources" class="section wrap library-section">
+    <div class="library-head">
+      <div><span class="eyebrow">SOFTWARE · AI · MEDIA · PROJECTS</span><h2>দরকারি লিংক সংগ্রহ</h2><p>Google Sheet-এ আপনি যে লিংক যোগ করবেন, এখানে স্বয়ংক্রিয়ভাবে দেখা যাবে।</p></div>
+    </div>
+    <label class="search-wrap" for="linkSearch"><span>⌕</span><input id="linkSearch" type="search" placeholder="নাম, ক্যাটাগরি বা লিংক খুঁজুন…" autocomplete="off"></label>
+    <p id="linkStatus" class="status" role="status">লিংক তালিকা লোড হচ্ছে…</p>
+    <div id="linkGrid" class="resource-grid" aria-live="polite"></div>
+  </section>
+
+  <section class="section wrap featured">
+    <div class="featured-photo">
+      <img src="https://drive.google.com/uc?export=view&id=19ibrW90xJFqz7XB9kKxtWp8TSsZh8Cgw" alt="SOHAG-এর ছবি" loading="lazy" referrerpolicy="no-referrer">
+    </div>
+    <div class="featured-copy"><span class="eyebrow">STAY CONNECTED</span><h2>শিখুন, তৈরি করুন, এগিয়ে যান।</h2><p>SOHAG TECHNOLOGY-এর সঙ্গে থাকুন প্রযুক্তি ও ডিজিটাল দুনিয়ার নতুন কিছু জানতে।</p>
+      <a class="btn btn-yellow" href="https://drive.google.com/file/d/19ibrW90xJFqz7XB9kKxtWp8TSsZh8Cgw/view" target="_blank" rel="noopener noreferrer">ছবি দেখুন</a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact wrap">
+    <span class="eyebrow">GET IN TOUCH</span><h2>যোগাযোগ করুন</h2>
+    <p>প্রশ্ন, পরামর্শ বা সহযোগিতার জন্য ইমেইল করুন।</p>
+    <a class="btn btn-yellow" href="mailto:mpysohag1019@gmail.com">ইমেইল করুন</a>
+    <p class="contact-email">mpysohag1019@gmail.com</p>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> SOHAG TECHNOLOGY <span class="footer-dot">•</span> Tech for a Better Tomorrow</footer>
+
+</body>
+</html>
