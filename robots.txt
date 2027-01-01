@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mpysohag1019-cell.github.io/sohag-technology/sitemap.xml
